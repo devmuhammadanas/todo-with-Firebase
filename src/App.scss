@@ -1,0 +1,16 @@
+$primary: #134;
+@import './Sass/Bootstrap.scss';
+@import './Pages/Frontend/PageNotFound/PageNotFound.scss';
+@import './Auth/AuthStyleSheet.scss';
+@import './Components/SacreenLoading/Screenloading.scss';
+@import './Pages/Frontend/Home/HomePage.scss';
+
+#root {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main{
+    flex: 1 0 auto;
+}
